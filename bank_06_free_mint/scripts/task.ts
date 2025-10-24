@@ -1,5 +1,4 @@
 import {
-  Constr,
   Data,
   LucidEvolution,
   MintingPolicy,
